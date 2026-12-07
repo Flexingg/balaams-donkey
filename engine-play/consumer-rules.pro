@@ -1,0 +1,5 @@
+-keep class com.google.mediapipe.tasks.genai.** { *; }
+-dontwarn javax.lang.model.**
+-dontwarn com.google.auto.value.**
+-dontwarn com.google.mediapipe.framework.image.**
+-dontwarn com.google.protobuf.**
